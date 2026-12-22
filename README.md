@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sodbileg Boldbayar
 
-<!--
-**SODBILEG-BOLDBAYAR/SODBILEG-BOLDBAYAR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Grade 12 student at MUST Lyceum in Darkhan, Mongolia. Building early-stage evaluation notes and computational experiments around language model robustness, low-resource languages, and physics visualization.
 
-Here are some ideas to get you started:
+## Researcher Access Program Draft
+- **Focus:** Robustness and model exploration on Mongolian prompts and natural perturbations (phrasing shifts, typos, formatting variations).
+- **Planned workflow:** Controlled prompt-evaluation runs, failure-mode tracking (accuracy, instruction following, edge cases), and side-by-side notes.
+- **Planned outputs:** Reproducible evaluation scripts, safe test suites, and summary findings (subject to OpenAI's sharing and usage policies).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Background
+- Physics and simulation experiments (computational visual models; no peer-reviewed publications yet).
+- Science explainers on YouTube ([@mr.pineman](https://www.youtube.com/@mr.pineman)).
+
+## Contact
+- Academic/application email: `sodbileg7yvk@moes.edu.mn`
